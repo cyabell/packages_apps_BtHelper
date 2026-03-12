@@ -30,7 +30,6 @@ android_app {
         "PlatformComposeCore",
         "SettingsLib",
         "SettingsLibSettingsTheme",
-        "custom-sdk_org.lsposed.hiddenapibypass_hiddenapibypass",
     ],
 
     resource_dirs: [
